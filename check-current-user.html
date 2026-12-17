@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Current Firebase User</title>
+</head>
+<body>
+    <h1>Current Firebase User Check</h1>
+    <div id="result">Checking...</div>
+
+    <script type="module">
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js';
+        import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js';
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCUUQFnxzjps3PN4zdRbUmFAra4mbUEIho",
+            authDomain: "client-mvp-d8d1a.firebaseapp.com",
+            projectId: "client-mvp-d8d1a",
+            storageBucket: "client-mvp-d8d1a.firebasestorage.app",
+            messagingSenderId: "960667324819",
+            appId: "1:960667324819:web:401f2fa0a4928322441866"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+
+        onAuthStateChanged(auth, (user) => {
+            const resultDiv = document.getElementById('result');
+            if (user) {
+                resultDiv.innerHTML = `
+                    <h2>✅ Signed In</h2>
+                    <p><strong>Email:</strong> ${user.email}</p>
+                    <p><strong>UID:</strong> ${user.uid}</p>
+                    <p><strong>Display Name:</strong> ${user.displayName || 'None'}</p>
+                    <hr>
+                    <h3>Expected Project Owner:</h3>
+                    <p><strong>Email:</strong> atharva@test.com</p>
+                    <p><strong>UID:</strong> braQe0ccTIXjiI1wL0yQiiQcF8k1</p>
+                    <hr>
+                    <h3>Match:</h3>
+                    <p style="color: ${user.uid === 'braQe0ccTIXjiI1wL0yQiiQcF8k1' ? 'green' : 'red'}; font-size: 24px;">
+                        ${user.uid === 'braQe0ccTIXjiI1wL0yQiiQcF8k1' ? '✅ UIDs MATCH! You can access the project.' : '❌ UIDs DON\'T MATCH! Sign in with atharva@test.com instead.'}
+                    </p>
+                `;
+            } else {
+                resultDiv.innerHTML = `
+                    <h2>❌ Not Signed In</h2>
+                    <p>Please sign in to your app first, then refresh this page.</p>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

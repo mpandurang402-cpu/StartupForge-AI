@@ -1,0 +1,667 @@
+PRD 
+
+# Product Requirements Document (PRD)
+
+# StartupForge AI
+
+### AI Startup Co-Founder & MVP Builder
+
+
+Tech Stack:
+
+- Next.js 15 (Frontend + Backend)
+- TypeScript
+- Firebase (Auth, Firestore, Storage)
+- LangGraph
+- OpenAI API
+- ShadCN UI
+- Tailwind CSS
+- Tavily / Firecrawl
+
+---
+
+# 1. Executive Summary
+
+StartupForge AI is an AI-powered Startup Co-Founder platform that helps entrepreneurs transform startup ideas into validated, research-backed, technically feasible MVP blueprints.
+
+The platform leverages multiple AI agents to perform:
+
+- Market Research
+- Competitor Analysis
+- Startup Validation
+- Product Planning
+- Technical Architecture Design
+- Database Design
+- API Planning
+- Development Roadmap Generation
+- Starter Code Planning
+
+Unlike traditional AI report generators, StartupForge creates a persistent project workspace where users can continuously interact with AI agents, ask follow-up questions, modify requirements, and regenerate outputs.
+
+The platform behaves like an AI Product Manager, Technical Architect, Startup Consultant, and Engineering Lead working together.
+
+---
+
+# 2. Problem Statement
+
+Founders often spend weeks validating startup ideas before writing a single line of code.
+
+Challenges include:
+
+- Lack of market knowledge
+- No structured validation process
+- Poor MVP planning
+- Unclear technical architecture
+- Difficulty estimating costs
+- Lack of technical co-founders
+
+Existing AI tools generate disconnected outputs and do not support iterative planning.
+
+Users need a system that acts as a continuous startup planning partner.
+
+---
+
+# 3. Product Vision
+
+To become the AI Co-Founder for founders, students, indie hackers, and startup teams.
+
+Users should be able to:
+
+Idea → Research → Validate → Plan → Architect → Build → Iterate
+
+within a single collaborative workspace.
+
+---
+
+# 4. Target Users
+
+## Startup Founders
+
+Need validation before investing money.
+
+## Indie Hackers
+
+Need quick MVP planning.
+
+## Students
+
+Need startup project documentation and architecture.
+
+## Hackathon Teams
+
+Need rapid idea validation and technical planning.
+
+## Product Managers
+
+Need automated PRD generation.
+
+---
+
+# 5. Goals
+
+## Business Goals
+
+- Reduce startup planning time by 90%
+- Improve idea validation quality
+- Increase founder productivity
+
+## User Goals
+
+- Validate startup ideas
+- Discover competitors
+- Generate PRDs
+- Create technical architectures
+- Plan development
+- Continuously refine ideas
+
+---
+
+# 6. Core Workflow
+
+User Submits Idea
+
+↓
+
+Research Agent
+
+↓
+
+Product Manager Agent
+
+↓
+
+Validation Agent
+
+↓
+
+Architecture Agent
+
+↓
+
+Code Planning Agent
+
+↓
+
+Startup Workspace
+
+↓
+
+Interactive AI Co-Founder Chat
+
+↓
+
+Continuous Iteration
+
+---
+
+# 7. Multi-Agent System
+
+## Agent 1: Research Agent
+
+Purpose:
+
+Perform live market research.
+
+Responsibilities:
+
+- Competitor discovery
+- Pricing analysis
+- Market trends
+- Industry insights
+- User pain points
+- Market opportunities
+
+Tools:
+
+- Tavily Search
+- Firecrawl
+- OpenAI
+
+Output:
+
+- Competitors
+- Market Trends
+- Opportunities
+- Risks
+- Industry Analysis
+
+---
+
+## Agent 2: Product Manager Agent
+
+Purpose:
+
+Design the product strategy.
+
+Responsibilities:
+
+- Problem Statement
+- User Personas
+- User Stories
+- MVP Scope
+- Revenue Model
+- Feature Prioritization
+
+Output:
+
+- PRD
+- User Stories
+- Feature List
+- Business Model
+
+---
+
+## Agent 3: Validation Agent
+
+Purpose:
+
+Evaluate startup feasibility.
+
+Metrics:
+
+- Market Need
+- Revenue Potential
+- Competition
+- Feasibility
+- Scalability
+
+Output:
+
+Startup Score
+
+Detailed Validation Report
+
+Recommendations
+
+---
+
+## Agent 4: Technical Architect Agent
+
+Purpose:
+
+Design the technical foundation.
+
+Responsibilities:
+
+- Tech Stack Selection
+- System Architecture
+- API Design
+- Infrastructure Design
+- Security Recommendations
+
+Output:
+
+Architecture Blueprint
+
+---
+
+## Agent 5: Code Planning Agent
+
+Purpose:
+
+Generate engineering implementation plans.
+
+Responsibilities:
+
+- Folder Structure
+- Component Hierarchy
+- Database Schema
+- API Endpoints
+- Development Roadmap
+
+Output:
+
+Technical Implementation Guide
+
+---
+
+# 8. AI Co-Founder Chat (NEW CORE FEATURE)
+
+## Overview
+
+After project generation, users enter a persistent AI workspace.
+
+Instead of receiving a static report, users can continue conversations with the generated project.
+
+This becomes the primary interaction model.
+
+---
+
+## Example Questions
+
+Research Questions
+
+- Who is our strongest competitor?
+- What pricing model should we use?
+- Find competitors only in India.
+
+Product Questions
+
+- Add multilingual support.
+- Remove subscription plans.
+- Suggest more MVP features.
+
+Architecture Questions
+
+- Replace Firebase with Supabase.
+- Can this scale to 1 million users?
+- Which database is better?
+
+Development Questions
+
+- Generate API endpoints.
+- Create Firestore schema.
+- Generate authentication flow.
+
+Business Questions
+
+- What should be our launch strategy?
+- How should we acquire users?
+- Suggest monetization plans.
+
+---
+
+## Agent Routing System
+
+A Supervisor Agent decides which specialized agent should answer.
+
+User Question
+
+↓
+
+Supervisor Agent
+
+↓
+
+Agent Selection
+
+↓
+
+Context Retrieval
+
+↓
+
+Response Generation
+
+---
+
+# 9. Project Memory System
+
+Every project maintains persistent memory.
+
+Stored Data:
+
+- Original Idea
+- Research Results
+- PRD
+- Validation Reports
+- Architecture
+- Roadmaps
+- User Modifications
+- Conversation History
+
+Benefits:
+
+- Long-term project understanding
+- Context-aware conversations
+- Continuous refinement
+
+---
+
+# 10. Dynamic Regeneration System
+
+Users can modify generated outputs.
+
+Examples:
+
+"Use MongoDB instead of Firestore"
+
+"Target enterprises instead of students"
+
+"Make this a B2B SaaS"
+
+System automatically regenerates:
+
+- Architecture
+- Database Design
+- Roadmaps
+- Cost Estimates
+
+without restarting the workflow.
+
+---
+
+# 11. Features
+
+## Authentication
+
+Firebase Authentication
+
+Methods:
+
+- Email Login
+- Google Login
+
+---
+
+## Project Dashboard
+
+View:
+
+- Projects
+- Status
+- Reports
+- Conversations
+
+---
+
+## Startup Workspace
+
+Tabs:
+
+- Research
+- Validation
+- PRD
+- Architecture
+- Roadmap
+- Database
+- Code Plan
+- AI Co-Founder Chat
+
+---
+
+## Live Agent Progress
+
+Display:
+
+- Active Agent
+- Completion Status
+- Processing Logs
+
+---
+
+## Export System
+
+Export:
+
+- PDF
+- Markdown
+- JSON
+
+---
+
+## Interactive Chat
+
+Persistent project-specific conversations.
+
+---
+
+# 12. Functional Requirements
+
+Users must be able to:
+
+- Create projects
+- Generate startup plans
+- View generated outputs
+- Chat with AI agents
+- Modify requirements
+- Regenerate sections
+- Export reports
+- Access historical projects
+
+---
+
+# 13. Non-Functional Requirements
+
+Performance:
+
+- Initial response < 5 seconds
+- Full workflow < 3 minutes
+
+Scalability:
+
+- 1000+ concurrent users
+
+Availability:
+
+- 99.9%
+
+Security:
+
+- Protected routes
+- Firebase Authentication
+- Secure API keys
+
+Reliability:
+
+- Retry failed agent executions
+
+---
+
+# 14. Database Design (Firestore)
+
+Users
+
+- uid
+- email
+- createdAt
+
+Projects
+
+- projectId
+- userId
+- title
+- idea
+- status
+- createdAt
+
+ResearchReports
+
+- reportId
+- projectId
+- content
+
+PRDs
+
+- prdId
+- projectId
+- content
+
+ArchitectureReports
+
+- architectureId
+- projectId
+- content
+
+Roadmaps
+
+- roadmapId
+- projectId
+- content
+
+ChatMessages
+
+- messageId
+- projectId
+- role
+- content
+- timestamp
+
+ProjectMemory
+
+- projectId
+- embeddings
+- metadata
+
+---
+
+# 15. LangGraph Workflow
+
+START
+
+↓
+
+Research Agent
+
+↓
+
+Product Manager Agent
+
+↓
+
+Validation Agent
+
+↓
+
+Architecture Agent
+
+↓
+
+Code Planning Agent
+
+↓
+
+Memory Storage
+
+↓
+
+Workspace Creation
+
+↓
+
+END
+
+Follow-up Questions:
+
+User Query
+
+↓
+
+Supervisor Agent
+
+↓
+
+Context Retrieval
+
+↓
+
+Agent Routing
+
+↓
+
+Response
+
+---
+
+# 16. Success Metrics
+
+Product Metrics
+
+- Projects Created
+- Reports Generated
+- Chat Sessions
+
+AI Metrics
+
+- Agent Completion Rate
+- Response Accuracy
+- Regeneration Success Rate
+
+Business Metrics
+
+- User Retention
+- Export Usage
+- Returning Users
+
+---
+
+# 17. Future Enhancements
+
+Phase 2
+
+- Investor Pitch Deck Generator
+- Financial Forecast Agent
+- Pricing Strategy Agent
+- Go-To-Market Agent
+
+Phase 3
+
+- Full Code Generation
+- GitHub Repository Creation
+- One-Click Deployment
+- CI/CD Pipeline Generation
+
+Phase 4
+
+- Multi-Agent Collaboration View
+- Team Workspaces
+- Startup CRM Integration
+- Investor Matching System
+
+---
+
+# 18. Final Product Positioning
+
+StartupForge AI is not an AI report generator.
+
+It is an AI Startup Co-Founder platform that continuously helps founders research, validate, architect, plan, and refine startup ideas through a persistent multi-agent workspace powered by memory and conversational intelligence.
